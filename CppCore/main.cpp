@@ -8,13 +8,13 @@ using namespace std;
 #include "Player.h"
 
 int main(void){
-    string newGuildName;
     string newPlayerName;
+    string newGuildName;
 
-    cout << "Enter the name of player: ";
+    cout << "Enter the name of your player: ";
     getline(cin, newPlayerName);
 
-    cout << "Enter the name of guild: ";
+    cout << "Enter the name of your guild: ";
     getline(cin, newGuildName);
 
     Player player(newPlayerName);
