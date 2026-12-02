@@ -12,6 +12,27 @@ int main(void) {
     string newGuildName;
     int choice;
 
+    cout << "Are you wanting to create a new or continue with an existing guild?" << endl; 
+    cout << "1: New Guild" << endl; 
+    cout << "2: Existing Guild " << endl; 
+    cin >> choice;
+
+    if (choice == 1)
+    {
+        /* code */
+    }
+    else if (choice == 2)
+    {
+        /* code */
+    }
+    else
+    {
+        /* code */
+    }
+    
+    
+    
+
     cout << "Enter the name of your player: ";
     getline(cin, newPlayerName);
 
